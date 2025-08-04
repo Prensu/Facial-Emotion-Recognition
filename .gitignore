@@ -1,0 +1,38 @@
+# Ignore virtual environment
+myenv/
+
+# Ignore model file
+emotional_damage.keras
+
+# Ignore large dataset file
+Dataset/fer2013.csv
+
+
+# Ignore Python cache files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore VS Code settings
+.vscode/
+
+# Ignore Mac/Linux/Windows system files
+.DS_Store
+Thumbs.db
+
+# Ignore logs and temporary files
+*.log
+*.tmp
+
+# Ignore Streamlit's cache
+.streamlit/
+
+# Ignore test coverage reports
+htmlcov/
+coverage.xml
+*.cover
